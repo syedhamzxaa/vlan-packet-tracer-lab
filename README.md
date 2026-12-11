@@ -1,6 +1,6 @@
 # VLAN-Segmented Office LAN (Cisco Packet Tracer)
 
-Open-ended lab for **Data Communication and Computer Networks Lab** (6th semester, Spring 2026), done as a group of two.
+Open-ended lab for **Data Communication and Computer Networks Lab** (6th semester, Spring 2026).
 The task was to design a switched LAN for an office with four departments and keep them separated with VLANs.
 The full write-up (design, implementation, performance analysis, alternative solution) is in [`docs/vlan-lab-report.pdf`](docs/vlan-lab-report.pdf).
 
